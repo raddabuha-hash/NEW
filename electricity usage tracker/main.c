@@ -2,7 +2,8 @@
 
 int main(){
 
-printf("jEBAC SSSS\n" );
+int a = 5;
+printf("Value of a: %d\n", a);
 
 
     return 0;
